@@ -10,8 +10,6 @@ const projects = [
     year: '2026',
     stack: ['Python', 'PyTorch', 'Transformers', 'TensorBoard', 'GENCODE'],
     accent: '#BFFF36',
-    stamp: 'v0.2.0-beta',
-    stampVariant: 'lime',
   },
   {
     id: '02',
@@ -19,13 +17,11 @@ const projects = [
     title: 'FilterCycle / FLUX',
     subtitle: 'Microplastic Filtration Hardware',
     blurb:
-      'Research-grade microplastic filter built with co-creator. Pitched at TiE Carolinas, advancing through ISEF. Hardware, materials science, and pitch craft in one.',
+      'Research-grade microplastic filter built with co-creator. Pitched at TiE Carolinas, advancing through ISEF.',
     role: 'Co-creator · Builder',
-    year: '2025–26',
+    year: '2025-26',
     stack: ['Hardware', 'Materials', 'Research', 'Pitch'],
     accent: '#00E5FF',
-    stamp: 'PROTOTYPE-04',
-    stampVariant: 'cream',
   },
   {
     id: '03',
@@ -38,8 +34,6 @@ const projects = [
     year: '2026',
     stack: ['LLM APIs', 'Automation', 'Outreach', 'Image Gen'],
     accent: '#F04000',
-    stamp: 'PROD · LIVE',
-    stampVariant: 'red',
   },
   {
     id: '04',
@@ -47,13 +41,11 @@ const projects = [
     title: 'Prediction Market Algorithm',
     subtitle: 'Automated Event-Market Trading',
     blurb:
-      'Five-layer architecture: data ingestion → signal generation → prediction model → risk engine → dashboard. Fractional Kelly sizing. Multi-agent LLM reasoning layer.',
+      'Five layers: data ingestion, signal generation, a prediction model, a risk engine, and a dashboard. Fractional Kelly sizing. Multi-agent LLM reasoning layer.',
     role: 'Founder · Quant',
     year: '2026',
     stack: ['Python', 'Streamlit', 'Multi-agent LLMs', 'Kelly Criterion'],
     accent: '#FF1493',
-    stamp: 'INTERNAL · α',
-    stampVariant: 'red',
   },
   {
     id: '05',
@@ -66,8 +58,6 @@ const projects = [
     year: '2026',
     stack: ['React', 'Supabase', 'Clerk', 'Plaid', 'TypeScript'],
     accent: '#C800FF',
-    stamp: 'BUILD #0142',
-    stampVariant: 'lime',
   },
 ];
 

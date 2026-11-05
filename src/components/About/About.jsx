@@ -15,7 +15,7 @@ export default function About() {
     <section className="about" id="about">
       <div className="about__inner container">
         <MarginNote side="right" rotate={-6} top="18%">
-          almost eagle &mdash; one merit badge out
+          almost eagle, one merit badge out
         </MarginNote>
         <MarginNote side="left" rotate={3} top="60%">
           v slept 4 hrs writing this

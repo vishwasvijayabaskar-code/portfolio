@@ -55,7 +55,6 @@ export default function HeroTitle() {
         <span className="hero__tagline" data-tagline>
           / {TAGLINE}
         </span>
-        <span className="hero__id">[ID — 16YO · NC]</span>
       </div>
     </h1>
   );

@@ -52,7 +52,7 @@ export default function Projects({ isDesktop = true }) {
     <section className="projects" id="projects">
       <div className="projects__intro container">
         <MarginNote side="right" rotate={-5} top="40%">
-          click any panel &mdash; rabbit hole
+          click any panel: rabbit hole
         </MarginNote>
         <h2 className="projects__heading display">
           Things <span className="lime">/ built</span>.
@@ -79,8 +79,8 @@ export default function Projects({ isDesktop = true }) {
           </div>
         )}
         <div className={`projects__track ${isDesktop ? 'is-horizontal' : 'is-vertical'}`} ref={trackRef}>
-          {projects.map((p, i) => (
-            <ProjectPanel project={p} index={i} key={p.id} />
+          {projects.map((p) => (
+            <ProjectPanel project={p} key={p.id} />
           ))}
         </div>
       </div>

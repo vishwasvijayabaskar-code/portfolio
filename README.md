@@ -36,7 +36,7 @@ Tagline: **Puzzles to Problems.**
 ## Typography (Google Fonts)
 
 - Display: **Anton** (condensed bold)
-- Body: **Space Grotesk** (modern sans)
+- Body: **Mali** (Comic Sans-style)
 - Mono: **JetBrains Mono**
 
 ## Run

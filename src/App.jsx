@@ -18,7 +18,7 @@ const Chess404 = lazy(() => import('./pages/Chess404.jsx'));
 function RouteFallback() {
   return (
     <main style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', fontFamily: 'JetBrains Mono, monospace', color: '#BFFF36', letterSpacing: '0.22em', fontSize: 11 }}>
-      ▓ LOADING ▓
+      Loading
     </main>
   );
 }

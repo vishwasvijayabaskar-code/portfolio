@@ -49,9 +49,6 @@
     filter: none;
   }
   .margin-note::before {
-    content: '// ';
-    color: rgba(191, 255, 54, 0.5);
-    transform: none;
-    margin-right: 0;
+    content: none;
   }
 }

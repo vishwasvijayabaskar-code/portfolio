@@ -6,7 +6,7 @@ import App from './App.jsx';
 
 gsap.registerPlugin(ScrollTrigger);
 
-// Google Analytics — only loads if VITE_GA_ID set in env
+// Google Analytics: only loads if VITE_GA_ID set in env
 const gaId = import.meta.env.VITE_GA_ID;
 if (gaId && typeof window !== 'undefined') {
   const s = document.createElement('script');

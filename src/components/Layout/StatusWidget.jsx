@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import './status-widget.css';
 
-const NOW_PLAYING_FALLBACK = 'J. Cole — 4 Your Eyez Only';
+const NOW_PLAYING_FALLBACK = 'J. Cole · 4 Your Eyez Only';
 const WEATHER_FALLBACK = 'Cary, NC · 64°F · clear';
 const STATUS_OPTIONS = [
   'BUILDING lncRNA model',
@@ -47,7 +47,7 @@ async function fetchNowPlaying() {
     if (!res.ok) throw new Error('spotify fail');
     const j = await res.json();
     if (!j.playing || !j.title) return null;
-    return `${j.artist} — ${j.title}`;
+    return `${j.artist} · ${j.title}`;
   } catch {
     return null;
   }
@@ -101,7 +101,6 @@ export default function StatusWidget() {
 
   return (
     <div className="status-widget mono" aria-hidden="true">
-      <span className="status-widget__title">SYSTEM/ONLINE</span>
       <div className="status-widget__row">
         <span className="status-widget__dot" />
         <span className="status-widget__key">LIVE</span>

@@ -51,7 +51,7 @@ export default function Contact() {
     <section className="contact" id="contact" ref={ref}>
       <div className="contact__inner container">
         <p className="contact__pretitle mono">
-          ▓ OPEN INBOX · OPEN TO RESEARCH, BUILDS, WEIRD IDEAS
+          Open to research, builds, weird ideas
         </p>
         <h2 className="contact__email-headline display" ref={headlineRef}>
           <span className="contact__email-link" onClick={copyEmail}>
@@ -61,7 +61,7 @@ export default function Contact() {
           </span>
         </h2>
         <p className="contact__sublede mono">
-          ↑ CLICK TO COPY · OR REACH ME ↓
+          Click to copy
         </p>
 
         <div className="contact__links">
@@ -84,7 +84,7 @@ export default function Contact() {
           <span>Built with React · Three.js · GSAP · Framer Motion</span>
         </footer>
 
-        {toast && <div className="contact__toast mono">{toast} → {EMAIL}</div>}
+        {toast && <div className="contact__toast mono">{toast}: {EMAIL}</div>}
       </div>
     </section>
   );
